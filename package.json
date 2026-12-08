@@ -1,0 +1,46 @@
+{
+  "name": "bb-plugin-antigravity-usage",
+  "version": "0.1.8",
+  "description": "Show Google Antigravity quota in BB's Provider usage panel.",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "antigravity",
+    "gemini",
+    "quota"
+  ],
+  "engines": {
+    "bb": ">=0.51",
+    "bbPluginSdk": ">=0.6.216"
+  },
+  "bb": {
+    "name": "Antigravity Usage",
+    "description": "See Antigravity's weekly and five-hour quotas, account email, and plan in BB's Provider usage panel.",
+    "branding": {
+      "icon": "ChartBar"
+    },
+    "server": "./server.ts",
+    "host": "./host.ts"
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc",
+    "test": "bb plugin build && node --test"
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andremonteiro95/bb-plugin-antigravity-usage.git"
+  },
+  "bbMarketplace": {
+    "category": "token-usage-and-limits"
+  }
+}
